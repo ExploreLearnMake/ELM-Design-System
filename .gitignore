@@ -5,3 +5,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.af
+# Rendered wallpapers (regenerate with Wallpapers/generate.js)
+Wallpapers/output/
+node_modules/

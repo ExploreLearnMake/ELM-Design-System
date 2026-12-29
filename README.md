@@ -10,6 +10,7 @@ This repo is meant to be used **with Claude** — other projects (in the parent 
 | --- | --- |
 | [design-schema.md](design-schema.md) | The design system itself — color palette (light/dark modes + functional colors), typography, logo usage guidance, and an optional spacing scale. Includes WCAG contrast ratios and colorblind-simulation notes behind each color choice. |
 | `Logos/` | Final logo/icon/favicon exports — SVG and PNG, black and white variants, multiple sizes. See the "Logo Usage" table in `design-schema.md` for which file to use where. |
+| [Wallpapers/](Wallpapers/README.md) | Generator for the 5120 × 1440 desktop wallpapers, with and without the logo. Images are rendered on demand, not tracked. |
 | `ColorSchemes.af` | Affinity source file for the color palette. Not tracked in git (see below) — kept locally as the editable source behind the palette in `design-schema.md`. |
 
 ## How to use this in a project
