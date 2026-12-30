@@ -15,7 +15,7 @@ This repo is meant to be used **with Claude** — other projects (in the parent 
 ## How to use this in a project
 
 - **Colors and type:** read `design-schema.md` and pull the hex values / token names directly — don't introduce new brand colors in a project without adding them here first, so the palette stays consistent across sites/apps.
-- **Logos:** use the file already in `Logos/` that matches the placement (see the Logo Usage table for size/background guidance). Don't re-export or re-color the logo per project.
+- **Logos:** use the file already in `Logos/` that matches the placement (see the Logo Usage table for size/background guidance). Black and white are the defaults; the seasonal color versions are for artwork such as wallpapers. New color versions are fine when a project calls for one: keep the shapes unchanged, start from the brand palette, and save the finished SVG back to `Logos/` so it can be reused.
 - **New asset needs:** if a project needs a brand asset that doesn't exist yet (e.g. a new export size, a letterhead, an email signature), log it in the parent workspace's `assets-inventory.md` scratchpad rather than creating a one-off in the project folder.
 
 ## Status
